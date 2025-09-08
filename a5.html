@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title>HTML LIST EXAMPLE</title>
+        <style>
+            .list1{
+                border: 2px solid #ccc;
+                padding: 20px;
+                width: 300px;
+                margin: auto;
+                margin-bottom: 20px;
+            } 
+            /* this is psuedo colon 
+            to insert emojis */
+            .list1 li::marker{
+                content: "✅";
+            }
+
+            .list1 li{
+                background-color: lightgoldenrodyellow;
+                margin-bottom: 10px;
+                padding: 10px;
+                list-style-position: inside;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+
+            .list2{
+                padding: 20px;
+                border: 2px dashed darkslateblue;
+                width: 400px;
+                margin: auto;
+                color: darkslateblue;
+                margin-top: 40px;
+            }
+            .list2 li{
+                /* to add an image to the list go to flat icons to doenload and paste the image and the give the url as the location of the imagw icon */
+                list-style-image: url(./check-mark.png);
+                font-size: 1.3rem;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                list-style-position: inside;
+                background-color: rgba(71, 61, 139, 0.34);
+                margin-bottom: 10px;
+                padding: 10px;
+                border-radius: 10px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <center>
+            <h1>Examples</h1>
+        </center>
+        <hr>
+          <ol class="list1"> 
+            <li>Cashback</li>
+            <li>Discount in Course fees</li>
+            <li>Discount in course Upgradation</li>
+            <li>Vochers</li>
+        </ol>
+        <hr>
+         <ol class="list2"> 
+            <li>Cashback</li>
+            <li>Discount in Course fees</li>
+            <li>Discount in course Upgradation</li>
+            <li>Vochers</li>
+        </ol>
+    </body>
+</html>
